@@ -1,0 +1,28 @@
+/* Journey line: draws as you scroll, a train rides it, stations light up */
+body{position:relative}
+.journey{position:absolute;inset:0 0 auto 0;width:100%;pointer-events:none;z-index:2;overflow:hidden;contain:strict}
+.journey svg{display:block;width:100%;height:100%;overflow:visible}
+.j-base{fill:none;stroke:#9fbfae;stroke-width:2;stroke-dasharray:2 8;stroke-linecap:round;opacity:.7}
+.j-run{fill:none;stroke:url(#journey-gradient);stroke-width:4;stroke-linecap:round;filter:drop-shadow(0 0 6px #7fe0b0aa)}
+.j-st circle{fill:var(--paper);stroke:#9fbfae;stroke-width:3;transition:.35s}
+.j-st.on circle{stroke:#1d8a6a;fill:#c0eccb;r:9}
+.j-st text{font:700 12px system-ui,sans-serif;fill:#496362;opacity:0;transition:.35s}
+.j-st.on text{opacity:1;fill:#163137}
+.j-train{fill:#ffc879;stroke:#163137;stroke-width:2.5}
+.journey:not([data-labels="on"]) .j-st text{display:none}
+@media(max-width:700px){.j-base{stroke-width:1.5}.j-run{stroke-width:2.5}.j-st circle{r:4;stroke-width:1.5}.j-st.on circle{r:5}.j-train{r:4;stroke-width:1.5}}
+@media(prefers-reduced-motion:reduce){.j-st circle,.j-st text{transition:none}}
+/* hero refresh */
+.rail-hero{border-radius:32px}
+.rail-hero .rail-story h1{font-size:clamp(2.25rem,6.5vw,6.3rem);letter-spacing:-.05em;line-height:1;text-wrap:balance;max-inline-size:13ch;overflow-wrap:anywhere}
+.rail-card{backdrop-filter:blur(18px) saturate(1.2);background:#0f2a35aa!important;border:1px solid #ffffff2e!important;box-shadow:0 30px 70px #04141c88}
+.rail-primary{box-shadow:0 10px 30px #ffc87955}
+header{background:#102b36d9!important;backdrop-filter:blur(18px)}
+header .top a,header .brand{color:#f2f8ee!important}
+header select{background:#ffffff18;color:#f2f8ee;border:1px solid #ffffff33;border-radius:10px;padding:6px 8px}
+header select option{color:#163137;background:#fbfdf7}
+header .skip:focus-visible,header :focus-visible{outline:2px solid #ffc879;outline-offset:3px}
+/* product definition */
+.what{margin:34px auto 10px;max-width:880px;text-align:center;padding-inline:14px}
+.what h2{font:650 clamp(1.8rem,4.2vw,3rem)/1.05 Georgia,serif;letter-spacing:-.04em;margin:0 0 12px}
+.what p{font-size:1.1rem;color:var(--muted);margin:0 auto;max-width:62ch}

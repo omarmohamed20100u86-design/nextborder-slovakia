@@ -32,6 +32,8 @@ Object.assign(messages,{
 });
 Object.assign(messages,{
  hero1title:['Go somewhere. Get home on time.','Vyrazte na cestu. Vráťte sa načas.','اطلع رحلة. وارجع في معادك.'],
+ defTitle:['What is Next Border?','Čo je Next Border?','إيه هو Next Border؟'],
+ defCopy:['A return-trip planner for Slovak trains. Tell it when you must be home and it shows only trips where the way there and the way back both work.','Plánovač ciest vlakom so spiatočnou cestou. Zadáte, kedy musíte byť doma, a ukáže len cesty, kde vyjdú oba smery.','مخطط رحلات بالقطر في سلوفاكيا. تقوله لازم ترجع امتى، فيوريك بس الرحلات اللي الذهاب والرجوع فيها مظبوطين.'],
  hero1copy:['Find real scheduled trains for both legs before you commit to the trip.','Pred cestou si nájdite spoje podľa grafikónu v oboch smeroch.','شوف القطارات المقررة للذهاب والرجوع قبل ما تقرر تسافر.'],
  hero2title:['Start with the ride home.','Začnite cestou domov.','ابدأ بقطار الرجوع.'],
  hero2copy:['Set the time you need to be back. See which destinations still leave you enough time to explore.','Nastavte čas návratu a zistite, v ktorých cieľoch máte dosť času.','حدد آخر معاد للرجوع وشوف أنهي وجهات هتديك وقت كفاية هناك.'],

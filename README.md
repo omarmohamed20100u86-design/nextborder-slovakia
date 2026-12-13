@@ -20,7 +20,7 @@ This runs the landing page and trip planner. Weather requires the included same-
 - `vercel.json`: deploy this folder as a Vercel project with `public` as the output directory.
 
 ## Tests
-From the project root with Node.js 22 or newer, run `node test.mjs`, `node test-ui.mjs`, and `node test-landing.mjs`.
+From the project root with Node.js 22 or newer, run `node test.mjs`, `node test-ui.mjs`, `node test-landing.mjs`, and `node test-journey.mjs`.
 
 ## Data and credits
 - Železnice Slovenskej republiky (ŽSR), [Slovak national rail GTFS](https://data.slovensko.sk/datasety/ebeeedf1-aca2-451a-bdc0-35d536714888), [CC BY 1.0](https://creativecommons.org/licenses/by/1.0/). The included snapshot covers December 13, 2026 to December 11, 2027. The included converter filters and compacts the timetable into a direct-trip dataset; routes with inconsistent clock ordering around Ukraine were excluded. The source archive is in `data/`.
@@ -31,3 +31,5 @@ From the project root with Node.js 22 or newer, run `node test.mjs`, `node test-
 ## AI assistance
 
 AI tools assisted with the development of this project and generated the three landing-page illustrations. The trip planner uses deterministic timetable logic; its plain-language filters use rules, not a hosted language model.
+
+The landing includes a decorative route that fills as the page scrolls. Its station markers align to page sections and mirror in Arabic. The route is static when motion is paused or reduced motion is enabled.

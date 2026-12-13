@@ -56,7 +56,7 @@ if(main&&hero){
  };
  const paint=()=>{
   if(!route)return;
-  const isStatic=motionPreference.matches||hero.dataset.motion==='off';
+  const isStatic=motionPreference.matches||hero.dataset.motionPaused==='true';
   const progress=isStatic?1:Math.min(1,Math.max(0,scrollY/Math.max(1,pageHeight-innerHeight)));
   const offset=length*progress;
   route.style.strokeDashoffset=length-offset;
@@ -75,7 +75,7 @@ if(main&&hero){
  addEventListener('load',()=>schedule(true));
  motionPreference.addEventListener('change',()=>schedule());
  new ResizeObserver(()=>schedule(true)).observe(main);
- new MutationObserver(()=>schedule()).observe(hero,{attributeFilter:['data-motion']});
+ new MutationObserver(()=>schedule()).observe(hero,{attributeFilter:['data-motion-paused']});
  new MutationObserver(()=>schedule(true)).observe(document.documentElement,{attributeFilter:['dir','lang']});
  schedule(true);
 }

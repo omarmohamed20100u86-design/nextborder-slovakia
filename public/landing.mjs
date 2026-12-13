@@ -23,6 +23,7 @@ function setPose(){
 }
 function motion(){
  hero.dataset.motion=active()?'on':'off';
+ hero.dataset.motionPaused=paused?'true':'false';
  button.dataset.t=paused||reduced.matches?'railPlay':'railPause';
  const lang=document.documentElement.lang;
  const labels={en:['Pause motion','Play motion'],ar:['وقّف الحركة','شغّل الحركة'],sk:['Pozastaviť pohyb','Zapnúť pohyb']};

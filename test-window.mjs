@@ -15,4 +15,6 @@ assert.equal(storyProgress(-620,80,960,500),1);
 const html=readFileSync('public/index.html','utf8'),app=readFileSync('public/app.mjs','utf8');
 for(const key of ['windowKicker','windowTitle','windowCopy','windowExample']){assert(html.includes('data-t="'+key+'"'));assert(app.includes(key+':['));}
 assert(html.indexOf('href="#planner" data-t="nav">Plan a trip</a>',html.indexOf('id="window-to-map"'))<html.indexOf('id="planner"'));
+assert(readFileSync('public/window.mjs','utf8').includes("hero?.dataset.motionPaused!=='true'"));
+assert(readFileSync('public/landing.mjs','utf8').includes("hero.dataset.motionPaused=paused?'true':'false'"));
 console.log('PASS: window-to-map interpolation, scroll clamping, trilingual text, planner link');

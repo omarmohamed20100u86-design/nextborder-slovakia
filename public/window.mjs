@@ -15,7 +15,7 @@ if(story){
  let pending=0;
  function paint(){
   pending=0;
-  const active=!reduce.matches&&!short.matches&&hero?.dataset.motion!=='off';
+  const active=!reduce.matches&&!short.matches&&hero?.dataset.motionPaused!=='true';
   story.toggleAttribute('data-enabled',active);
   const b=story.getBoundingClientRect(), top=parseFloat(getComputedStyle(sticky).top)||0;
   const p=active?storyProgress(b.top,top,b.height,sticky.offsetHeight):1;
@@ -28,7 +28,7 @@ if(story){
  const schedule=()=>{if(!pending)pending=requestAnimationFrame(paint);};
  addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule,{passive:true});
  reduce.addEventListener('change',schedule);short.addEventListener('change',schedule);
- if(hero)new MutationObserver(schedule).observe(hero,{attributeFilter:['data-motion']});
+ if(hero)new MutationObserver(schedule).observe(hero,{attributeFilter:['data-motion-paused']});
  new ResizeObserver(schedule).observe(sticky);
  schedule();
 }

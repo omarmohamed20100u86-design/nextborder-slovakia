@@ -35,3 +35,5 @@ AI tools assisted with the development of this project and generated the three l
 The landing includes a decorative route that fills as the page scrolls. Its station markers align to page sections and mirror in Arabic. The route is static when motion is paused or reduced motion is enabled.
 
 The window-to-map sequence, in `public/window.css` and `public/window.mjs`, turns an illustrated train window into a schematic Košice–Prešov route as the visitor scrolls. It does not change the route planner or represent a live train position. Pausing motion or enabling reduced motion displays a static map. Run `node test-window.mjs` to validate the reveal math and markup.
+
+The latest cinematic scene uses one Canvas-rendered 3D railway and procedural terrain. Scroll controls the camera's position and elevation; the same rail geometry becomes the aerial route, not a second image. The scene is illustrative (not geospatial or a live position). The accessible/static view and direct link to the planner remain available.

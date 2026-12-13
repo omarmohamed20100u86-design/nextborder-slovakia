@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b3541"><meta name="description" content="Next Border: a Slovakia-first return-trip planner that checks both legs against your time limits."><title>Next Border | Slovakia Trip Planner</title><link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/border.css?v=4"><script src="/app.mjs?v=6" type="module"></script><script src="/landing.mjs?v=5" type="module"></script><link rel="stylesheet" href="/journey.css?v=2"><script src="/journey.mjs?v=3" type="module"></script><style>.product-mark{display:inline-block;flex:none;vertical-align:middle;margin-inline-end:6px;width:2.24rem;height:2.24rem;object-fit:contain}.brand,.top .logo{white-space:nowrap}</style><link rel="stylesheet" href="/window.css?v=1"><script type="module" src="/window.mjs?v=2"></script></head>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b3541"><meta name="description" content="Next Border: a Slovakia-first return-trip planner that checks both legs against your time limits."><title>Next Border | Slovakia Trip Planner</title><link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/border.css?v=4"><script src="/app.mjs?v=6" type="module"></script><script src="/landing.mjs?v=5" type="module"></script><link rel="stylesheet" href="/journey.css?v=2"><script src="/journey.mjs?v=3" type="module"></script><style>.product-mark{display:inline-block;flex:none;vertical-align:middle;margin-inline-end:6px;width:2.24rem;height:2.24rem;object-fit:contain}.brand,.top .logo{white-space:nowrap}</style><link rel="stylesheet" href="/window.css?v=2"><script type="module" src="/window.mjs?v=3"></script></head>
 <body><a class="skip" href="#planner" data-t="skip">Skip to planner</a><header><div class="shell top"><a class="brand" href="#"><img src="/mark.svg" class="product-mark" width="36" height="36" alt="">Next Border</a><nav aria-label="Sections"><a href="#planner" data-t="nav">Plan a trip</a><a href="#sources" data-t="sources">Sources</a></nav><label><span class="sr">Language</span><select id="language"><option value="en">English</option><option value="sk">Slovenčina</option><option value="ar">العربية</option></select></label></div></header>
 <main class="shell">
 <section class="hero rail-hero" aria-label="Next Border introduction">
@@ -49,28 +49,11 @@
    <p data-t="windowCopy">Look out over Slovakia, then follow a sample ride from Košice to Prešov. Plan your own trip below.</p>
    <a class="window-cta" href="#planner" data-t="nav">Plan a trip</a>
   </div>
-  <div class="window-display">
-   <div class="window-frame">
-    <div class="window-land" aria-hidden="true"><img src="/rail-valley.webp" alt="" width="1400" height="788"></div>
-    <div class="window-glass" aria-hidden="true"></div>
-    <svg class="window-map" viewBox="0 0 640 360" aria-hidden="true" focusable="false">
-     <defs>
-      <pattern id="window-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7ba897" stroke-opacity=".18"/></pattern>
-      <linearGradient id="window-track"><stop stop-color="#f8c77e"/><stop offset="1" stop-color="#bdf6c4"/></linearGradient>
-     </defs>
-     <rect width="640" height="360" fill="#0d302f"/>
-     <rect width="640" height="360" fill="url(#window-grid)"/>
-     <g fill="none" stroke="#518878" stroke-width="2" opacity=".4">
-      <path d="M-30 214Q89 110 155 160T323 103 445 30 684 43M-17 254Q102 140 170 198T343 141 466 68 687 81M-10 298Q98 177 184 235T364 181 485 105 690 117M18 341Q114 224 199 278T385 223 512 145 700 155M143 390Q188 293 255 322T418 267 538 185 704 195"/>
-      <path d="M45 94Q102 48 167 90T286 63 374 21" stroke-dasharray="3 8"/>
-     </g>
-     <path class="window-track-base" d="M106 266 C165 266 187 202 262 205 S363 155 401 131 472 105 534 83" fill="none" stroke="#729d8c" stroke-width="4" stroke-dasharray="4 8" stroke-linecap="round"/>
-     <path class="window-track-flow" pathLength="100" d="M106 266 C165 266 187 202 262 205 S363 155 401 131 472 105 534 83" fill="none" stroke="url(#window-track)" stroke-width="5" stroke-linecap="round"/>
-     <circle cx="106" cy="266" r="8" fill="#ffc879"/><circle cx="534" cy="83" r="8" fill="#bdf6c4"/>
-     <circle class="window-map-train" cx="106" cy="266" r="7" fill="#fff9e6" stroke="#0d302f" stroke-width="3"/>
-     <g fill="#eef8e8" font-family="system-ui,sans-serif" font-size="26" font-weight="700"><text x="92" y="307">Košice</text><text x="519" y="58" text-anchor="end">Prešov</text></g>
-    </svg>
-   </div>
+  <div class="window-display" aria-hidden="true">
+   <canvas class="window-world" width="1280" height="720"></canvas>
+   <div class="window-frame"></div><div class="window-vignette"></div>
+   <span class="window-reel">NB / 01</span>
+   <span class="window-altitude"><b>00</b><i></i></span>
    <div class="window-caption"><span data-t="windowExample">Illustrated route</span><span dir="ltr">Košice ⇄ Prešov</span></div>
   </div>
  </div>

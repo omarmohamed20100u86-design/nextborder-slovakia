@@ -15,7 +15,7 @@ export function camera(p,aspect=1.6){
  const glide=smooth(0,.67,p),lift=smooth(.27,1,p),z=mix(-5,38,glide);
  const px=mix(trackX(z),0,lift),py=mix(2.4,119,lift),pz=mix(z,60,lift);
  const aim=[mix(trackX(z+24),0,lift),mix(2.6,0,lift),mix(z+26,60.5,lift)];
- return {eye:[px,py,pz],aim,lift,zoom:mix(1.03* Math.min(1,aspect/1.25)+.12,.86*Math.max(1,aspect/1.4),lift)};
+ return {eye:[px,py,pz],aim,lift,zoom:mix(1.03* Math.min(1,aspect/1.25)+.12,.70,lift)};
 }
 const normalize=v=>{const mag=Math.hypot(...v);return v.map(x=>x/mag);};
 const sub=(a,b)=>a.map((x,i)=>x-b[i]);

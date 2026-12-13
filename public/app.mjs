@@ -32,6 +32,10 @@ Object.assign(messages,{
 });
 Object.assign(messages,{
  hero1title:['Go somewhere. Get home on time.','Vyrazte na cestu. Vráťte sa načas.','اطلع رحلة. وارجع في معادك.'],
+ windowKicker:['01 / FROM WINDOW TO ROUTE','01 / Z OKNA NA TRASU','٠١ / من الشباك للخريطة'],
+ windowTitle:['From the window to the way home.','Od výhľadu z okna až po cestu domov.','من شباك القطر لطريق الرجوع.'],
+ windowCopy:['Look out over Slovakia, then follow a sample ride from Košice to Prešov. Plan your own trip below.','Pozrite sa na Slovensko z okna vlaku a sledujte ukážkovú trasu z Košíc do Prešova. Naplánujte si vlastnú cestu nižšie.','بص على سلوفاكيا من الشباك، وتابع مثال رحلة من كوشيتسه لبريشوف. وخطّط رحلتك تحت.'],
+ windowExample:['Illustrated route','Ilustračná trasa','رسم توضيحي للمسار'],
  defTitle:['What is Next Border?','Čo je Next Border?','إيه هو Next Border؟'],
  defCopy:['A return-trip planner for Slovak trains. Tell it when you must be home and it shows only trips where the way there and the way back both work.','Plánovač ciest vlakom so spiatočnou cestou. Zadáte, kedy musíte byť doma, a ukáže len cesty, kde vyjdú oba smery.','مخطط رحلات بالقطر في سلوفاكيا. تقوله لازم ترجع امتى، فيوريك بس الرحلات اللي الذهاب والرجوع فيها مظبوطين.'],
  hero1copy:['Find real scheduled trains for both legs before you commit to the trip.','Pred cestou si nájdite spoje podľa grafikónu v oboch smeroch.','شوف القطارات المقررة للذهاب والرجوع قبل ما تقرر تسافر.'],

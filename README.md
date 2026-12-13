@@ -33,3 +33,5 @@ From the project root with Node.js 22 or newer, run `node test.mjs`, `node test-
 AI tools assisted with the development of this project and generated the three landing-page illustrations. The trip planner uses deterministic timetable logic; its plain-language filters use rules, not a hosted language model.
 
 The landing includes a decorative route that fills as the page scrolls. Its station markers align to page sections and mirror in Arabic. The route is static when motion is paused or reduced motion is enabled.
+
+The window-to-map sequence, in `public/window.css` and `public/window.mjs`, turns an illustrated train window into a schematic Košice–Prešov route as the visitor scrolls. It does not change the route planner or represent a live train position. Pausing motion or enabling reduced motion displays a static map. Run `node test-window.mjs` to validate the reveal math and markup.

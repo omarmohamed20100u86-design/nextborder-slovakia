@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b3541"><meta name="description" content="Next Border: a Slovakia-first return-trip planner that checks both legs against your time limits."><title>Next Border | Slovakia Trip Planner</title><link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/border.css?v=4"><script src="/app.mjs?v=4" type="module"></script><script src="/landing.mjs?v=4" type="module"></script><style>.product-mark{display:inline-block;flex:none;vertical-align:middle;margin-inline-end:6px;width:2.24rem;height:2.24rem;object-fit:contain}.brand,.top .logo{white-space:nowrap}</style></head>
+<body><a class="skip" href="#planner" data-t="skip">Skip to planner</a><header><div class="shell top"><a class="brand" href="#"><img src="/mark.svg" class="product-mark" width="36" height="36" alt="">Next Border</a><nav aria-label="Sections"><a href="#planner" data-t="nav">Plan a trip</a><a href="#sources" data-t="sources">Sources</a></nav><label><span class="sr">Language</span><select id="language"><option value="en">English</option><option value="sk">Slovenčina</option><option value="ar">العربية</option></select></label></div></header>
+<main class="shell">
+<section class="hero rail-hero" aria-label="Next Border introduction">
+ <div class="rail-media" aria-hidden="true">
+  <div class="rail-shot rail-shot-valley is-active"><img src="/rail-valley.webp" alt="" fetchpriority="high" width="1400" height="788"></div>
+  <div class="rail-shot rail-shot-station"><img src="/rail-station.webp" alt="" width="1400" height="788"></div>
+  <div class="rail-shot rail-shot-night"><img src="/rail-window.webp" alt="" width="1400" height="788"></div>
+ </div>
+ <div class="rail-shade" aria-hidden="true"></div>
+ <div class="rail-atmosphere" aria-hidden="true"><div class="rail-prism"></div><div class="rail-trails"></div><div class="rail-beam"></div></div>
+ <div class="rail-viewfinder" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+ <svg class="rail-route" viewBox="0 0 530 120" aria-hidden="true">
+  <defs><linearGradient id="trackglow"><stop stop-color="#9adcc1" stop-opacity="0"/><stop offset=".45" stop-color="#c3f7d9"/><stop offset="1" stop-color="#ffc675"/></linearGradient></defs>
+  <path class="rail-track-soft" d="M8,103 C93,104 128,32 204,47 S324,122 378,67 S463,26 520,16"/>
+  <path class="rail-track-base" d="M8,103 C93,104 128,32 204,47 S324,122 378,67 S463,26 520,16"/>
+  <path class="rail-track-run" pathLength="100" d="M8,103 C93,104 128,32 204,47 S324,122 378,67 S463,26 520,16"/>
+  <circle cx="204" cy="47" r="4"/><circle cx="378" cy="67" r="4"/><circle cx="520" cy="16" r="4"/>
+ </svg>
+ <div class="rail-content">
+  <p class="rail-eyebrow" data-t="kicker">SLOVAKIA FIRST / RAIL TRIP PLANNER</p>
+  <div id="railStories" aria-live="off">
+   <div class="rail-story" id="rail-story-1"><h1 data-t="hero1title">Go somewhere. Get home on time.</h1><p data-t="hero1copy">Find real scheduled trains for both legs before you commit to the trip.</p></div>
+   <div class="rail-story" id="rail-story-2" hidden><h2 data-t="hero2title">Start with the ride home.</h2><p data-t="hero2copy">Set the time you need to be back. See which destinations still leave you enough time to explore.</p></div>
+   <div class="rail-story" id="rail-story-3" hidden><h2 data-t="hero3title">No match? Know why.</h2><p data-t="hero3copy">See what stopped the search and, when possible, try one change that makes a trip fit.</p></div>
+  </div>
+  <div class="rail-actions"><a class="cta rail-primary" href="#planner" data-t="nav">Plan a trip</a><button class="rail-demo" type="button" id="railDemo" disabled data-t="heroDemo">Try the Prešov example</button></div>
+ </div>
+ <aside class="rail-card" aria-label="Example trip">
+  <p data-t="railExample">ILLUSTRATIVE TRIP</p><div class="rail-station"><i></i><strong>Košice</strong><time>07:43</time></div>
+  <div class="rail-station"><i></i><strong>Prešov</strong><time>08:14</time></div>
+  <div class="rail-return"><span data-t="return">Return</span><strong>12:12</strong></div>
+  <small data-t="railTimetable">Example times · verify with the operator</small>
+ </aside>
+ <div class="rail-controls">
+  <div class="rail-dots" role="group" aria-label="Intro slides">
+   <button type="button" class="rail-dot is-selected" aria-controls="rail-story-1" aria-pressed="true" data-t="railOne">Plan</button>
+   <button type="button" class="rail-dot" aria-controls="rail-story-2" aria-pressed="false" data-t="railTwo">Return</button>
+   <button type="button" class="rail-dot" aria-controls="rail-story-3" aria-pressed="false" data-t="railThree">Find a fix</button>
+  </div>
+  <div class="rail-meter"><b id="railChapter" aria-hidden="true">01 / 03</b><div class="rail-timer" aria-hidden="true"><i></i></div><button class="rail-motion" type="button" id="railMotion" data-t="railPause" hidden>Pause motion</button><span class="rail-ai" data-t="railArt">AI illustration</span></div>
+ </div>
+</section>
+<div class="rail-facts" aria-label="Planner highlights">
+ <div><strong>706</strong><span data-t="railFact1">Slovak departure stations</span></div>
+ <div><strong>ŽSR</strong><span data-t="railFact2">Official timetable data</span></div>
+ <div><strong data-t="railFact3a">Both ways</strong><span data-t="railFact3">Direct journeys with a return</span></div>
+</div>
+<section class="planner" id="planner"><div class="panel search"><p class="label" data-t="s1">01 / PLAN</p><h2 data-t="plan">Your trip</h2><div class="querytool"><label for="words" data-t="plain">Describe your trip</label><div class="inline"><input id="words" type="text" maxlength="300"><button id="decode" type="button" class="secondary" data-t="decode">Fill filters</button></div><p id="parseMessage" class="small" role="status"></p></div>
+<form id="tripForm"><div class="formgrid">
+<label><span data-t="country">Departure country</span><select id="country"><option value="SK">Slovakia / Slovensko</option></select></label>
+<label><span data-t="origin">Departure station</span><input id="origin" type="search" list="stations" autocomplete="off" required maxlength="120"><datalist id="stations"></datalist></label>
+<label><span data-t="destination">Destination (optional)</span><input id="destination" list="destinationStations" maxlength="100" autocomplete="off"><datalist id="destinationStations"></datalist></label><label><span data-t="tripDate">Depart on</span><input type="date" id="date" required></label><label><span data-t="scope">Travel scope</span><select id="scope"><option value="domestic" data-t="domestic">Inside Slovakia</option><option value="abroad" data-t="abroad">Outside Slovakia</option><option value="any" data-t="anywhere">Either</option></select></label>
+<label><span data-t="duration">Trip duration</span><select id="nights"><option value="0" data-t="dayTrip">Day trip</option><option value="1" data-t="night1">One night</option><option value="2" data-t="night2">Two nights</option></select></label><label><span data-t="mood">Vibe</span><select id="vibe"><option value="" data-t="all">Any</option><option value="quiet" data-t="quiet">Quiet</option><option value="lively" data-t="lively">Lively</option><option value="nature" data-t="nature">Nature</option><option value="culture" data-t="culture">Culture</option></select></label>
+<label><span data-t="outAfter">Leave after</span><input type="time" id="outAfter" value="07:30" required></label><label><span data-t="backBy">Back by (return day)</span><input type="time" id="backBy" value="21:00" required></label>
+<label><span data-t="dwell">Minimum time there (hours)</span><input type="number" min="1" max="15" id="dwell" value="3" required></label><label><span data-t="budget">Total budget (€), optional</span><input type="number" id="budget" min="1" max="10000" step=".01"></label>
+<label><span data-t="lodging">Your lodging quote / night (€)</span><input type="number" id="lodging" min="0" max="5000" step=".01" disabled></label>
+<label><span data-t="fare">Your return fare quote (€)</span><input type="number" id="fare" min="0" max="10000" step=".01"></label>
+</div><p class="small" data-t="quoteNote">Optional quotes let us test the budget. Prices and availability are not fetched or verified here.</p><button type="submit" data-t="search" class="cta">Find return trips</button></form></div>
+<div class="results"><p class="label" data-t="s2">02 / COMPARE</p><h2 data-t="options">Trips with a way back</h2><p class="small" id="coverage"></p><p id="resultStatus" role="status" tabindex="-1" class="status"></p><div id="results"></div><section id="alternatives" class="panel alternatives" aria-labelledby="alternativesTitle" hidden><h3 id="alternativesTitle" data-t="altTitle">One change can make it work</h3><p class="small" data-t="altInfo">Each option changes only one filter. Nothing changes until you choose.</p><div id="alternativeOptions"></div></section><section id="clockCard" class="panel" hidden><h3 data-t="clockTitle">Can I still catch it?</h3><p class="small" data-t="clockIntro">Estimate the last time to leave for the selected return train. This uses scheduled departure, not a live train position.</p><p id="clockRoute"></p><div class="formgrid"><label><span data-t="atTime">Local time at destination</span><input type="time" id="when" value="17:00"></label><label><span data-t="walk">Minutes to station</span><input type="number" id="walk" min="0" max="180" value="20"></label></div><p role="status" id="catchResult"></p></section></div></section>
+<section id="sources" class="panel sources"><p class="label" data-t="s3">03 / VERIFY</p><h2 data-t="sources">Sources</h2><p id="sourceInfo" class="small"></p><p data-t="limits">Scheduled direct trains only. Some stations, routes and dates are not covered. No live delays, tickets, hotel availability or reservation. Confirm with the operator before leaving.</p></section>
+</main><footer class="shell"><span>Next Border</span><span data-t="foot">Independent planning demo. No personal data stored.</span></footer></body></html>
